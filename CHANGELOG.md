@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.20.0 — 2026-11-28
+
+- `platform-reference`, `manage-channels`, `using-bulkpublish` and
+  `video-publishing`: music on Instagram Reels (`platformSpecific.instagram.audio`,
+  tracks from `get_channel_options`), only for accounts connected through
+  Facebook; on any other Instagram account the Reel publishes without music.
+
 ## 1.19.4 — 2026-11-28
 
 - `schedule-post` and `using-bulkpublish`: the X limit row also says a post to
