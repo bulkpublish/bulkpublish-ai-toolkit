@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.19.3 — 2026-11-28
+
+- `platform-reference`, `schedule-post` and `using-bulkpublish`: X allows
+  25,000 characters for an account with a paid X subscription
+  (`metadata.xSubscription` on `list_channels` is `Basic`, `Premium` or
+  `PremiumPlus`) and 280 otherwise; a post to several X accounts gets the
+  smallest limit. Follows a server change that is not released yet.
+
 ## 1.19.2 — 2026-11-24
 
 - `schedule-post` and `using-bulkpublish`: a thread part can carry a poll
