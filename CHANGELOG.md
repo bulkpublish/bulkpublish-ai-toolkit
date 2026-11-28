@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.19.4 — 2026-11-28
+
+- `schedule-post` and `using-bulkpublish`: the X limit row also says a post to
+  several X accounts uses the smallest of their limits.
+
 ## 1.19.3 — 2026-11-28
 
 - `platform-reference`, `schedule-post` and `using-bulkpublish`: X allows
