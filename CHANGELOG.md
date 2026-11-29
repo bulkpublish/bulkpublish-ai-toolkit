@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.21.0 — 2026-11-29
+
+- `platform-reference` and `manage-channels`: Facebook Page mentions. Write
+  `@[Name](facebook:page:ID)` (from `search_mentions` on a Facebook channel) for a
+  real mention on Facebook and plain `@Name` everywhere else; `search_mentions`
+  also finds Instagram business and creator accounts on accounts connected
+  through Facebook.
+
 ## 1.20.0 — 2026-11-28
 
 - `platform-reference`, `manage-channels`, `using-bulkpublish` and
