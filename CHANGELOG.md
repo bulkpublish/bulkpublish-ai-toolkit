@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Antigravity plugin: `.antigravity-plugin/plugin.json` and `mcp_config.json`
+  make this repository installable with
+  `agy plugin install https://github.com/bulkpublish/bulkpublish-ai-toolkit`
+  (hosted server at `mcp.bulkpublish.com/mcp/full` plus all skills). The
+  manifest version is checked with the others.
+
 ## 1.20.0 — 2026-11-28
 
 - `platform-reference`, `manage-channels`, `using-bulkpublish` and

@@ -42,6 +42,7 @@ jobs:
           const cursorMarket = read('.cursor-plugin/marketplace.json');
           read('.mcp.json');
           read('mcp.json');
+          read('mcp_config.json');
 
           if (cursor) {
             exists(cursor.logo, 'Cursor logo');
@@ -64,6 +65,7 @@ jobs:
             '.cursor-plugin/marketplace.json': cursorMarket?.metadata?.version,
             'plugin.json': read('plugin.json')?.version,
             'gemini-extension.json': read('gemini-extension.json')?.version,
+            '.antigravity-plugin/plugin.json': read('.antigravity-plugin/plugin.json')?.version,
           };
           if (new Set(Object.values(versions)).size !== 1) {
             errors.push('Version drift: ' + JSON.stringify(versions));
