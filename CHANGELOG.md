@@ -1,7 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.21.1 — 2026-12-03
 
+- `content-organisation`: labels have a third `type`, `inbox`, for Inbox
+  conversations (applied with `set_conversation_labels`); `create_label`
+  defaults to `post`.
 - Antigravity plugin: `.antigravity-plugin/plugin.json` and `mcp_config.json`
   make this repository installable with
   `agy plugin install https://github.com/bulkpublish/bulkpublish-ai-toolkit`
