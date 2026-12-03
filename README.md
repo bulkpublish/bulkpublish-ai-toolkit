@@ -228,10 +228,28 @@ Get a key at [app.bulkpublish.com/developer](https://app.bulkpublish.com/develop
 
 ### Antigravity
 
-Antigravity accepts only `serverUrl` for a remote server. Its own docs are
-explicit that `url` and `httpUrl` are not supported, so the shape that works
-in Cursor fails here silently. Edit `~/.gemini/config/mcp_config.json` (or
-`.agents/mcp_config.json` in a workspace):
+**Plugin (recommended).** This repository is also an Antigravity plugin. It
+bundles the hosted server at `https://mcp.bulkpublish.com/mcp/full` (every
+tool) and the 38 skills in `skills/`. Install it with the Antigravity CLI:
+
+```bash
+agy plugin install https://github.com/bulkpublish/bulkpublish-ai-toolkit
+```
+
+Then sign in. In the CLI, run `/plugin`, expand **bulkpublish** under
+**Installed** and choose **Sign in**. In the Antigravity App, open
+**Customizations > Installed**, find BulkPublish under **MCP Servers** and
+click **Authenticate**. A BulkPublish page opens in your browser and asks once
+for a BulkPublish API key from **Settings > Developer**, and Antigravity then
+sends a bearer token with each request. Check it with `agy plugin list`, and remove it with
+`agy plugin uninstall bulkpublish`. The manifest is
+`.antigravity-plugin/plugin.json` and the server is in `mcp_config.json`.
+
+**Server only.** Antigravity accepts only `serverUrl` for a remote server. Its
+own docs are explicit that `url` and `httpUrl` are not supported, so the shape
+that works in Cursor fails here silently. Edit
+`~/.gemini/config/mcp_config.json` (or `.agents/mcp_config.json` in a
+workspace):
 
 ```json
 {

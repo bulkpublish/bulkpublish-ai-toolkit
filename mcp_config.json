@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "bulkpublish": {
+      "serverUrl": "https://mcp.bulkpublish.com/mcp/full"
+    }
+  }
+}
