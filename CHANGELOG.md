@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.21.4 — 2026-12-05
+
+- `platform-reference`: on Threads a video keeps its caption and drops
+  `topicTag` when the caption's first hashtag names a different topic (one
+  topic per post; the pair used to fail to publish).
+
 ## 1.21.3 — 2026-12-04
 
 - `manage-inbox`: a reply longer than the platform allows is refused before it
