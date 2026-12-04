@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.21.2 — 2026-12-04
+
+- `platform-reference`: Telegram takes images up to 10MB and video up to 50MB
+  (it said 5MB and 20MB, the limits for a file Telegram fetches by link, which
+  BulkPublish now uploads past). A larger file fails before anything is sent.
+
 ## 1.21.1 — 2026-12-03
 
 - `content-organisation`: labels have a third `type`, `inbox`, for Inbox
