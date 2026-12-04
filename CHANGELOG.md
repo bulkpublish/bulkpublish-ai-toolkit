@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.21.3 — 2026-12-04
+
+- `manage-inbox`: a reply longer than the platform allows is refused before it
+  is sent, with a message naming the limit; the skill lists the limits
+  (Messenger 2,000, Instagram messages 1,000 and comments 2,200, Threads 500,
+  Bluesky 300 / 1,000, TikTok 150, LinkedIn 1,250, Discord 2,000).
+
 ## 1.21.2 — 2026-12-04
 
 - `platform-reference`: Telegram takes images up to 10MB and video up to 50MB
