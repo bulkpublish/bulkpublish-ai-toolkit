@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.21.5 — 2026-12-08
+
+- `platform-reference`: Telegram posts render Markdown (`**bold**`,
+  `*italic*`, `[anchor text](https://…)` and the rest of the syntax Discord
+  reads); the caption limit counts the visible text. It used to say Markdown
+  was sent as plain text.
+
 ## 1.21.4 — 2026-12-05
 
 - `platform-reference`: on Threads a video keeps its caption and drops
