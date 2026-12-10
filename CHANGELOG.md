@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.22.0 — 2026-12-10
+
+- `platform-reference`: `isAiGenerated` on Facebook (the "AI info" label on
+  text, link and photo posts, Reels and video Stories; added a moment after
+  publishing on text, link and photo posts), X (discloses AI-generated media on
+  the first post and every thread part with media, not on a repost) and
+  Pinterest (the "AI modified" label on pins, video pins and carousels). Set it
+  only when the user says the content was made with AI.
+
 ## 1.21.5 — 2026-12-08
 
 - `platform-reference`: Telegram posts render Markdown (`**bold**`,
