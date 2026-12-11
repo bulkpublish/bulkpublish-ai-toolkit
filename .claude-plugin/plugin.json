@@ -1,6 +1,6 @@
 {
   "name": "bulkpublish",
-  "version": "1.22.0",
+  "version": "1.23.0",
   "description": "Social media automation toolkit — schedule posts, manage channels, track analytics across 15 platforms via MCP",
   "author": {
     "name": "BulkPublish",

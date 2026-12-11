@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.23.0 — 2026-12-11
+
+- `schedule-post`: a network can have its own first comment,
+  `platformSpecific.<platform>._firstComment` (wins over the top-level
+  `_firstComment`; an empty string means none on that network).
+
 ## 1.22.0 — 2026-12-10
 
 - `platform-reference`: `isAiGenerated` on Facebook (the "AI info" label on
