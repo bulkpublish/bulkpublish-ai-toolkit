@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.23.1 — 2026-12-12
+
+- `check-quota`: the plan list names Agency, the plan above Business.
+
 ## 1.23.0 — 2026-12-11
 
 - `schedule-post`: a network can have its own first comment,
