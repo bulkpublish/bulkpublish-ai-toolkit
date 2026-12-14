@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.24.0 — 2026-12-14
+
+- `platform-reference`: `_firstComment` now posts on TikTok (accounts with
+  comments and insights turned on, once the video is public, never on drafts or
+  `SELF_ONLY`, up to 1,200 characters) and Discord (a message in the post's
+  thread, or a reply to the post, up to 2,000 characters).
+
 ## 1.23.1 — 2026-12-12
 
 - `check-quota`: the plan list names Agency, the plan above Business.
