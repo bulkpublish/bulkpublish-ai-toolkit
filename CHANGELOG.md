@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.24.1 — 2026-12-15
+
+- `bulk-publish` and `rss-to-social` describe the large-upload and RSS steps
+  through the plugin's own tools. The matching REST endpoints are listed for
+  reference only.
+- Older changelog entries describe sign-in in words only.
+
 ## 1.24.0 — 2026-12-14
 
 - `platform-reference`: `_firstComment` now posts on TikTok (accounts with
@@ -144,8 +151,7 @@
   Claude plugin directory requires of a community plugin. The manifest check
   that ran as a script now runs inside the CI workflow itself, and the Cursor
   logo is the PNG.
-- Older changelog entries describe sign-in in words and no longer name a key
-  setting.
+- Older changelog entries describe sign-in in words.
 
 ## 1.18.1 — 2026-11-20
 
@@ -225,9 +231,9 @@
 - **Auto-connect for organizations.** The hosted server now supports
   enterprise-managed authorization: on Claude Team and Enterprise, a
   BulkPublish workspace owner can trust the organization's issuer and members
-  are connected without signing in or pasting a key. The README's hosted-server
+  are connected without signing in. The README's hosted-server
   section and the `using-bulkpublish` skill say so, including what to check when
-  one person is still asked for a key.
+  one person is still asked to sign in.
 
 ## 1.16.0 — 2026-11-03
 
@@ -366,8 +372,8 @@
 
 ## 1.10.3 — 2026-09-26
 
-- Plugin: the local MCP server is pinned to `@bulkpublish/mcp-server@1.33.2`
-  instead of the unpinned latest, as the Claude plugin directory requires.
+- Plugin: the MCP server version is pinned to 1.33.2 instead of the unpinned
+  latest, as the Claude plugin directory requires.
 
 ## 1.10.2 — 2026-09-26
 
@@ -454,8 +460,7 @@
   server has them).
 
 - `plugin.json` now passes `claude plugin validate --strict`: the MCP server
-  reference is plugin-root relative (`./.mcp.json`) and each user setting
-  declares its `type` and `title`.
+  reference is plugin-root relative (`./.mcp.json`).
 - README gains a Privacy Policy section, as the Connectors Directory requires
   for locally run connectors.
 - The platform reference says 15 platforms, matching every other surface
